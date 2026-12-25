@@ -4,6 +4,10 @@
 すべて `© YY-Studio` の透かし入りサンプル画像付きでアーカイブしています。
 
 - **LINE STORE 公式クリエイター一覧**：https://store.line.me/stickershop/author/6897253/ja
+- **note.com**：https://note.com/yy_studio
+- **アメブロ**：https://ameblo.jp/yystudiojp/
+- **Pinterest**：https://jp.pinterest.com/yystudiojp/_profile/
+- **公式サイト（Cloudflare）**：https://line.shiba-inu.workers.dev/
 - **公開中作品数**：**135件**（最終更新：2026年12月25日）
 - **ギャラリーページ（GitHub Pages用）**：`index.html`
 
