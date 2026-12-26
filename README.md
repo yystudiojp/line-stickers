@@ -1,4 +1,4 @@
-# YY-Studio LINEスタンプ 公式カタログ（全135作品）
+# YY-Studio LINEスタンプ 公式カタログ（全145作品）
 
 柴犬ファミリー・**シバフアザラシ**・**シバエナガ**・**シバリス**のオリジナルLINEスタンプ一覧です。
 すべて `© YY-Studio` の透かし入りサンプル画像付きでアーカイブしています。
@@ -8,11 +8,11 @@
 - **アメブロ**：https://ameblo.jp/yystudiojp/
 - **Pinterest**：https://jp.pinterest.com/yystudiojp/_profile/
 - **公式サイト（Cloudflare）**：https://line.shiba-inu.workers.dev/
-- **公開中作品数**：**135件**（最終更新：2026年12月25日）
+- **公開中作品数**：**145件**（最終更新：2026年12月25日）
 - **ギャラリーページ（GitHub Pages用）**：`index.html`
 
 ## カテゴリ別件数
-- 🎬 動くアニメーションスタンプ（**8件**）
+- 🎬 動くアニメーションスタンプ（**18件**）
 - 🦭 シバフアザラシ（静止画）（**72件**）
 - 🐦 シバエナガ（静止画）（**39件**）
 - 🐕 柴犬ファミリー（静止画）（**11件**）
@@ -21,18 +21,28 @@
 ---
 
 
-## 🎬 動くアニメーションスタンプ（8件）
+## 🎬 動くアニメーションスタンプ（18件）
 
 | プレビュー | タイトル | 詳細ページ | LINE STORE |
 |---|---|---|---|
-| <img src="images/128.jpg" width="84" alt="うごく！ちび誕生日シバフアザラシ"> | **うごく！ちび誕生日シバフアザラシ** | [詳細](items/128.md) | [公式ストア](https://store.line.me/stickershop/product/39054310/ja) |
-| <img src="images/129.jpg" width="84" alt="うごく！ちび敬語シバフアザラシ"> | **うごく！ちび敬語シバフアザラシ** | [詳細](items/129.md) | [公式ストア](https://store.line.me/stickershop/product/39054324/ja) |
-| <img src="images/130.jpg" width="84" alt="うごく！お願い＆謝罪アザラシ"> | **うごく！お願い＆謝罪アザラシ** | [詳細](items/130.md) | [公式ストア](https://store.line.me/stickershop/product/39054782/ja) |
-| <img src="images/131.jpg" width="84" alt="うごく！ぷるぷるビクビクアザラシ"> | **うごく！ぷるぷるビクビクアザラシ** | [詳細](items/131.md) | [公式ストア](https://store.line.me/stickershop/product/39054793/ja) |
-| <img src="images/132.jpg" width="84" alt="うごく！ゴロゴロ脱力アザラシ"> | **うごく！ゴロゴロ脱力アザラシ** | [詳細](items/132.md) | [公式ストア](https://store.line.me/stickershop/product/39054798/ja) |
-| <img src="images/133.jpg" width="84" alt="うごく！塩対応＆ツッコミアザラシ"> | **うごく！塩対応＆ツッコミアザラシ** | [詳細](items/133.md) | [公式ストア](https://store.line.me/stickershop/product/39054797/ja) |
-| <img src="images/134.jpg" width="84" alt="うごく！オヤジギャグアザラシ"> | **うごく！オヤジギャグアザラシ** | [詳細](items/134.md) | [公式ストア](https://store.line.me/stickershop/product/39054801/ja) |
-| <img src="images/135.jpg" width="84" alt="うごく！オヤジギャグアザラシ 第2弾"> | **うごく！オヤジギャグアザラシ 第2弾** | [詳細](items/135.md) | [公式ストア](https://store.line.me/stickershop/product/39054792/ja) |
+| <img src="images/128.jpg" width="84" alt="うごく！ちび誕生日シバフアザラシ"> | **うごく！ちび誕生日シバフアザラシ** | [詳細](items/128.md) | [公式ストア](https://store.line.me/stickershop/product/39076626/ja) |
+| <img src="images/129.jpg" width="84" alt="うごく！ちび敬語シバフアザラシ"> | **うごく！ちび敬語シバフアザラシ** | [詳細](items/129.md) | [公式ストア](https://store.line.me/stickershop/product/39054310/ja) |
+| <img src="images/130.jpg" width="84" alt="うごく！ちびさくらシバフアザラシ"> | **うごく！ちびさくらシバフアザラシ** | [詳細](items/130.md) | [公式ストア](https://store.line.me/stickershop/product/39054324/ja) |
+| <img src="images/131.jpg" width="84" alt="うごく！お願い＆謝罪アザラシ"> | **うごく！お願い＆謝罪アザラシ** | [詳細](items/131.md) | [公式ストア](https://store.line.me/stickershop/product/39054782/ja) |
+| <img src="images/132.jpg" width="84" alt="うごく！ぷるぷるビクビクアザラシ"> | **うごく！ぷるぷるビクビクアザラシ** | [詳細](items/132.md) | [公式ストア](https://store.line.me/stickershop/product/39054793/ja) |
+| <img src="images/133.jpg" width="84" alt="うごく！ゴロゴロ脱力アザラシ"> | **うごく！ゴロゴロ脱力アザラシ** | [詳細](items/133.md) | [公式ストア](https://store.line.me/stickershop/product/39054798/ja) |
+| <img src="images/134.jpg" width="84" alt="うごく！塩対応＆ツッコミアザラシ"> | **うごく！塩対応＆ツッコミアザラシ** | [詳細](items/134.md) | [公式ストア](https://store.line.me/stickershop/product/39054797/ja) |
+| <img src="images/135.jpg" width="84" alt="うごく！オヤジギャグアザラシ"> | **うごく！オヤジギャグアザラシ** | [詳細](items/135.md) | [公式ストア](https://store.line.me/stickershop/product/39054801/ja) |
+| <img src="images/136.jpg" width="84" alt="うごく！オヤジギャグアザラシ 第2弾"> | **うごく！オヤジギャグアザラシ 第2弾** | [詳細](items/136.md) | [公式ストア](https://store.line.me/stickershop/product/39054792/ja) |
+| <img src="images/137.jpg" width="84" alt="うごく！ぷくぷくピックルボール アザラシ"> | **うごく！ぷくぷくピックルボール アザラシ** | [詳細](items/137.md) | [公式ストア](https://store.line.me/stickershop/product/39060926/ja) |
+| <img src="images/138.jpg" width="84" alt="うごく！ぷくぷくピックルボール エナガ"> | **うごく！ぷくぷくピックルボール エナガ** | [詳細](items/138.md) | [公式ストア](https://store.line.me/stickershop/product/39060908/ja) |
+| <img src="images/139.jpg" width="84" alt="うごく！ぷくぷく毎日あいさつ アザラシ"> | **うごく！ぷくぷく毎日あいさつ アザラシ** | [詳細](items/139.md) | [公式ストア](https://store.line.me/stickershop/product/39061042/ja) |
+| <img src="images/140.jpg" width="84" alt="うごく！ぷくぷく毎日あいさつ エナガ"> | **うごく！ぷくぷく毎日あいさつ エナガ** | [詳細](items/140.md) | [公式ストア](https://store.line.me/stickershop/product/39061043/ja) |
+| <img src="images/141.jpg" width="84" alt="うごく！ぷくぷく抹茶 シバフアザラシ"> | **うごく！ぷくぷく抹茶 シバフアザラシ** | [詳細](items/141.md) | [公式ストア](https://store.line.me/stickershop/product/39061418/ja) |
+| <img src="images/142.jpg" width="84" alt="うごく！ぷくぷく抹茶 シバエナガ"> | **うごく！ぷくぷく抹茶 シバエナガ** | [詳細](items/142.md) | [公式ストア](https://store.line.me/stickershop/product/39061420/ja) |
+| <img src="images/143.jpg" width="84" alt="うごく！ぷくぷくお寿司 シバフアザラシ"> | **うごく！ぷくぷくお寿司 シバフアザラシ** | [詳細](items/143.md) | [公式ストア](https://store.line.me/stickershop/product/39061423/ja) |
+| <img src="images/144.jpg" width="84" alt="うごく！ぷくぷくお寿司 シバエナガ"> | **うごく！ぷくぷくお寿司 シバエナガ** | [詳細](items/144.md) | [公式ストア](https://store.line.me/stickershop/product/39061433/ja) |
+| <img src="images/145.jpg" width="84" alt="うごく！ぷくぷくカフェスイーツ シバフアザラシ"> | **うごく！ぷくぷくカフェスイーツ シバフアザラシ** | [詳細](items/145.md) | [公式ストア](https://store.line.me/stickershop/product/39061976/ja) |
 
 
 ## 🦭 シバフアザラシ（静止画）（72件）
